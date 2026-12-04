@@ -28,6 +28,7 @@ player is carrying.
 2. WHERE THE CODE IS HOSTED
 ---------------------------------------------------------------------
 GitHub repository (non-zipped source):
+https://github.com/kaparovaaidai18-tech/KeplerStation
     
 
 A zipped copy (KeplerStation.zip) was also submitted to the course
@@ -100,6 +101,7 @@ INSTALL / DEPLOY:
   2. Get the code, either:
        - Download KeplerStation.zip and unzip it, or
        - Clone it from GitHub:
+https://github.com/kaparovaaidai18-tech/KeplerStation
   3. Make sure all seven .py files are in the Same folder:
          game.py, player.py, chapter1.py, chapter2.py,
          chapter3.py, chapter4.py, chapter5.py
